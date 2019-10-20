@@ -8,11 +8,11 @@ Actualmente soporta las siguientes caracteristicas:
 * Minibar
 * Icon Badges en aplicaciones
 * Color de Badges Personalizados
+* Ordenar Aplicaciones
+* Icon Badges en Carpetas
 
 
 ## Funciones en Desarrollo
-* Icon Badges en Carpetas
 * Vista Horizontal
-* Ordenar Aplicaciones
 * Modo de Indicador
 * Gestures
